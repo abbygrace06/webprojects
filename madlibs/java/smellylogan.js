@@ -1,4 +1,0 @@
-function write()
-{
-     console.log("My [persons name] took me to the [name a fantasy world] carnival. As I was on the [name a thing] ride, it suddenly stopped. I meet a [name of a mythical creature]. They lead me through the tunnels of [name a city], where I meet other [give a plural of an animal]. They help me escape the carnival, by using a [name a way of transportation] to get around the tunnels faster. We take a left and i end up tripping on [name an object] and cutting my knee. The [name of mythical creature] gives me a [name a food] to heal my knee. It was disgusting. I see a light at the end of the tunnel.Just as I am about to escape, a huge [name a video game character boss] blocks the exit. I use a [name weapon] and the power of [name a food] to defeat them, and escape the carnival. ");
-}
