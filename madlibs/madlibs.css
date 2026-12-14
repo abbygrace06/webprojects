@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&display=swap');
+
+
+.edu-nsw-act-cursive,
+h1,
+h2{
+  font-family: "Edu NSW ACT Cursive", cursive;
+  font-optical-sizing: auto;
+  font-weight: 30;
+  font-style: normal;
+}
+
+/* --------------------------bs colours--------------------------- */
+:root {
+    --bs-dark: #000000;
+    --bs-dark-rgb: 0, 0, 0;
+    --bs-danger: #be045b;
+    --bs-danger-rgb: 190, 4, 91;
+}
+
+.brush {
+    max-width: 200px;
+
+}
+
+#Gang
+{
+    max-width: 500px;
+    rotate: -90deg;
+}
+
+
+
+/* text inputs */
+input[type="text"]:hover {
+    background-color: rgb(190, 4, 128);
+    border-radius: 15px;
+}
+
+input[type="text"]:focus {
+    background-color: rgb(235, 26, 148);
+}
+
+input[type='text'] {
+    border: 2px black;
+}
+
+/* body */
+
+header {
+    padding: 16px;
+}
+
+#HeaderText {
+    color: black;
+    font-size: 100px;
+}
+
+.btn-outline-success {
+    color: rgb(190, 4, 66);
+}
+
+.btn-outline-success:hover {
+    background-color: rgb(235, 26, 96);
+}
+
+
